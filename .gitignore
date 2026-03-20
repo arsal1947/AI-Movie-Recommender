@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB vector store
+chroma_db/
+
+# Data files (optional - remove if you want to push data)
+# data/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
